@@ -11,14 +11,14 @@
 * <big>I am a Mathematician currently pursuing an MSc degree in Computer Science at the University of Piraeus.</big>
 * <big>I hold a Bachelor of Science in Mathematics from the National and Kapodistrian University of Athens, where I graduated with a 7.61/10.</big>
 * <big>I have been delivering one-on-one mathematics tutoring to students across all educational levels since 2018.</big>
-* <big>I am currently expanding my software engineering knowledge by learning advanced Java, C#, HTML, CSS, and modern development practices.</big>
+* <big>I am currently expanding my knowledge by learning advanced Deep Learning with Artificial Neural Networks and Machine Learning practices.</big>
 
 
 <h2 align="center">Technical Skills</h2>
 
-* <big>**Programming Languages:** Python, C, SQL, and MATLAB.</big>
+* <big>**Programming Languages:** Python, C, Java, C#, SQL, HTML/CSS and MATLAB.</big>
 * <big>**Frameworks & Web:** Django, Django REST Framework, and WordPress.</big>
-* <big>**Tools & Operating Systems:** Windows, macOS, and Microsoft Office (Word, PowerPoint, Excel).</big>
+* <big>**Tools & Operating Systems:** Windows, macOS, and Microsoft Office.</big>
 * <big>**Languages:** English (ECPE Proficiency from the University of Michigan).</big>
 
 
